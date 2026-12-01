@@ -11,6 +11,12 @@
     // see https://developers.cloudflare.com/workers/configuration/compatibility-flags/#global-fetch-strictly-public
     "global_fetch_strictly_public",
   ],
+  // Dominio propio (DEC-014). Cloudflare crea los registros DNS y el certificado solo.
+  // La dirección workers.dev sigue andando.
+  "routes": [
+    { "pattern": "australstr.com.ar", "custom_domain": true },
+    { "pattern": "www.australstr.com.ar", "custom_domain": true },
+  ],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS",
