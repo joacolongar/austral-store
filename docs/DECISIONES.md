@@ -2,6 +2,11 @@
 
 > Una entrada por decisión, la más nueva arriba. Formato: contexto, decisión, alternativas descartadas, consecuencias. Si una decisión se reemplaza, marcala como "Reemplazada por DEC-n" en vez de borrarla.
 
+## DEC-014 · Botón de arrepentimiento por WhatsApp y dominio propio (2026-11-30)
+- **Contexto:** el lanzamiento (#12) pide botón de arrepentimiento (Res. 424/2020) y dominio propio, pero todavía no hay envío de mails (Resend llega en fase 2).
+- **Decisión:** `/arrepentimiento` es un formulario que arma el pedido y lo abre en WhatsApp; la web no guarda datos. La marca responde con el código de identificación dentro de las 24 h. Dominio: australstr.com.ar (comprado en NIC Argentina). La URL pública vive en `urlSitio` (`src/config/marca.ts`) y se cambia recién cuando el dominio esté activo en Cloudflare, para que sitemap y Open Graph no apunten a un dominio que todavía no responde.
+- **Consecuencias:** cuando haya mails, el formulario puede mandar además un mail con el código automático. Los textos de Nosotros y Cambios son borradores a revisar por joaco.
+
 ## DEC-013 · Filtro por color deducido de las piedras (2026-11-28)
 - **Contexto:** el #9 pide filtrar el catálogo por color, pero la pieza no tiene campo de color.
 - **Decisión:** el color de una pieza son las familias de color de sus piedras (violetas, rosas, verdes, azules, blancos…), calculadas a partir del `#RRGGBB` de cada piedra en `src/lib/colores.ts`. La editora no carga nada extra.

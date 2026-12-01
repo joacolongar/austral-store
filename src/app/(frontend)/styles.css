@@ -83,3 +83,24 @@
     bottom: 96px;
   }
 }
+
+/* Páginas de texto (Nosotros, ayuda y legales). */
+.texto-largo h2 {
+  margin-top: 0.75rem;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+.texto-largo ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+.texto-largo p a,
+.texto-largo li a {
+  font-weight: 600;
+  text-decoration: underline;
+}
