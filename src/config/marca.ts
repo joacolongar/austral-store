@@ -8,11 +8,8 @@ export const marca = {
   email: null as string | null,
 }
 
-/**
- * Dirección pública de la web (links absolutos, sitemap, Open Graph).
- * Cuando el dominio propio esté apuntado a Cloudflare, cambiar acá (ver docs/BITACORA.md).
- */
-export const urlSitio = 'https://austral-store.joaquinortizlongar.workers.dev'
+/** Dirección pública de la web (links absolutos, sitemap, Open Graph). Dominio propio, DEC-014. */
+export const urlSitio = 'https://australstr.com.ar'
 
 /** Desde dónde se despachan los envíos (joaco, 2026-11-30). */
 export const origenEnvios = 'San Luis o Buenos Aires'

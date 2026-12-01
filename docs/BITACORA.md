@@ -10,7 +10,7 @@
 
 ## Próximos pasos
 1. joaco: revisar textos de Nosotros y Cambios, y mergear el PR del #12.
-2. joaco: agregar australstr.com.ar en Cloudflare (plan Free) y cargar los nameservers en NIC Argentina → Delegaciones. Cuando esté Active: sumar `routes` con `custom_domain` (apex y www) en `wrangler.jsonc`, cambiar `urlSitio` y sumar el email al footer. Con eso se cierra #12.
+2. Dominio: joaco ya agregó australstr.com.ar en Cloudflare y delegó en NIC a melinda/reese.ns.cloudflare.com (2026-11-30). Rama `feat/12-dominio` (PR en borrador) suma las rutas `custom_domain` y cambia `urlSitio`: mergear recién cuando Cloudflare marque el dominio Active, si no el deploy falla. Con eso se cierra #12. Email de contacto: pendiente.
 3. Crear el usuario de la editora (un admin, desde Usuarios → Crear) y que cargue piezas y piedras.
 4. Preview por PR, pendiente dentro de #3. #8 (Deportes) en Fase 3 (DEC-012).
 
