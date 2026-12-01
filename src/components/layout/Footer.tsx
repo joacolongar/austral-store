@@ -33,6 +33,10 @@ export function Footer() {
               Tienda
             </Link>
             {'  ·  '}
+            <Link className={enlace} href="/nosotros">
+              Nosotros
+            </Link>
+            {'  ·  '}
             <Link className={enlace} href="/ayuda/envios">
               Ayuda
             </Link>
@@ -44,6 +48,15 @@ export function Footer() {
           <a className={enlace} href={linkInstagram()} rel="noopener" target="_blank">
             @{marca.instagram}
           </a>
+          <p className="pt-2 text-xs">
+            <Link className={enlace} href="/ayuda/cambios">
+              Cambios y devoluciones
+            </Link>
+            {'  ·  '}
+            <Link className="font-semibold underline" href="/arrepentimiento">
+              Botón de arrepentimiento
+            </Link>
+          </p>
         </div>
       </div>
 
@@ -67,6 +80,11 @@ export function Footer() {
           <li>
             <Link className={enlace} href="/deportes">
               Deportes
+            </Link>
+          </li>
+          <li>
+            <Link className={enlace} href="/nosotros">
+              Nosotros
             </Link>
           </li>
         </Columna>

@@ -7,7 +7,7 @@ import React from 'react'
 import { FichaInteractiva, type PuntoFoto } from '@/components/accesorios/FichaInteractiva'
 import { GrillaPiedras } from '@/components/accesorios/TarjetaPiedra'
 import { Badge, Button, formatoPrecio } from '@/components/ui'
-import { cuidadosAccesorios, linkWhatsApp } from '@/config/marca'
+import { cuidadosAccesorios, linkWhatsApp, urlSitio } from '@/config/marca'
 import { aFoto, aPiedraPublica, type PiedraPublica } from '@/lib/catalogo'
 import { buscarPiedras, buscarPieza } from '@/lib/consultas'
 import type { Piedra } from '@/payload-types'
@@ -127,8 +127,29 @@ export default async function PiezaPage({ params }: Props) {
     </div>
   )
 
+  // Datos estructurados para Google (precio, disponibilidad, fotos).
+  const datosProducto = {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: pieza.nombre,
+    description: pieza.descripcion || `${pieza.nombre}, pieza única hecha a mano.`,
+    image: fotos.map((f) => new URL(f.url, urlSitio).toString()),
+    brand: { '@type': 'Brand', name: 'Austral Store' },
+    offers: {
+      '@type': 'Offer',
+      price: pieza.precio,
+      priceCurrency: 'ARS',
+      availability: vendida ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock',
+      url: `${urlSitio}/accesorios/${slug}`,
+    },
+  }
+
   return (
     <main className="mx-auto flex max-w-[1440px] flex-col px-4 pt-1 pb-6 text-texto sm:px-10 sm:pt-2">
+      <script
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(datosProducto).replace(/</g, '\\u003c') }}
+        type="application/ld+json"
+      />
       <nav aria-label="Ruta" className="hidden pb-4 text-xs opacity-75 sm:block">
         <Link className="hover:underline" href="/accesorios">
           Accesorios

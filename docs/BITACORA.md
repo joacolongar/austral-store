@@ -4,15 +4,15 @@
 
 ## Estado actual
 - **Fase:** 1 · Catálogo
-- **Trabajando en:** #11 Editor de puntos en el panel (rama `feat/11-editor-puntos`, PR abierto). #10 mergeado.
+- **Trabajando en:** #12 Lanzamiento (rama `feat/12-lanzamiento`, PR abierto). Falta conectar el dominio australstr.com.ar.
 - **Bloqueos:** ninguno.
 - **Supuestos vigentes:** venta en Argentina (Mercado Pago, envíos locales). Lanzamiento con compra por WhatsApp (5492665011054).
 
 ## Próximos pasos
-1. joaco: revisar y mergear el PR del #11.
-2. #12 Lanzamiento. #8 (Deportes) en Fase 3 (DEC-012).
-3. Crear el usuario de la editora (Ajustes → Usuarios) y que cargue piezas y las 15 piedras.
-4. Preview por PR, pendiente dentro de #3.
+1. joaco: revisar textos de Nosotros y Cambios, y mergear el PR del #12.
+2. joaco: agregar australstr.com.ar en Cloudflare (plan Free) y cargar los nameservers en NIC Argentina → Delegaciones. Cuando esté Active: sumar `routes` con `custom_domain` (apex y www) en `wrangler.jsonc`, cambiar `urlSitio` y sumar el email al footer. Con eso se cierra #12.
+3. Crear el usuario de la editora (un admin, desde Usuarios → Crear) y que cargue piezas y piedras.
+4. Preview por PR, pendiente dentro de #3. #8 (Deportes) en Fase 3 (DEC-012).
 
 ## Pendientes de joaco
 - Dominio elegido (australstore.com.ar / austral.store / otro). Con el dominio se suma el email de contacto al footer.
@@ -20,6 +20,12 @@
 - Lista inicial de piedras con su significado (la arma la editora).
 
 ## Sesiones
+
+### 2026-11-30 · #12 Lanzamiento (parte 1)
+- Datos de joaco: dominio australstr.com.ar (comprado en NIC), envíos desde San Luis o Buenos Aires, la cuenta de la editora puede esperar.
+- Páginas: `/nosotros` (borrador), `/ayuda/envios`, `/ayuda/cambios` (borrador, 10 días de arrepentimiento por Ley 24.240 art. 34, cambios 30 días) y `/arrepentimiento` (formulario que abre WhatsApp, DEC-014). Componente `PaginaTexto`. Links en el footer (en celular, Botón de arrepentimiento visible).
+- SEO: `metadataBase`, Open Graph y Twitter por defecto (foto de campaña), `sitemap.xml` dinámico con piezas y piedras, `robots.txt` (sin /admin, /api, /muestra), datos estructurados `Product` en la ficha.
+- "Lo quiero abre WhatsApp con el producto" ya estaba desde #10.
 
 ### 2026-11-28 · #11 Editor de puntos en el panel
 - Campo `ui` `marcarPiedras` en Productos (solo accesorios), antes del array `piedras`: muestra la foto principal, tocar suma un punto, se elige la piedra con chips (con buscador si hay más de 8), los números se arrastran y "Borrar punto" lo saca. Escribe en el array `piedras` (x/y en %, 1 decimal), que queda abajo como "Piedras en la foto (en números)" para ajuste fino.

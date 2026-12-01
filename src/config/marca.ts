@@ -8,6 +8,15 @@ export const marca = {
   email: null as string | null,
 }
 
+/**
+ * Dirección pública de la web (links absolutos, sitemap, Open Graph).
+ * Cuando el dominio propio esté apuntado a Cloudflare, cambiar acá (ver docs/BITACORA.md).
+ */
+export const urlSitio = 'https://austral-store.joaquinortizlongar.workers.dev'
+
+/** Desde dónde se despachan los envíos (joaco, 2026-11-30). */
+export const origenEnvios = 'San Luis o Buenos Aires'
+
 export const linkWhatsApp = (mensaje = marca.whatsappMensaje) =>
   `https://wa.me/${marca.whatsapp}?text=${encodeURIComponent(mensaje)}`
 
@@ -20,6 +29,7 @@ export const navegacion = {
     { texto: 'Guía de piedras', href: '/accesorios/piedras' },
     { texto: 'Deportes', href: '/deportes' },
   ],
+  marca: [{ texto: 'Nosotros', href: '/nosotros' }],
   ayuda: [
     { texto: 'Envíos', href: '/ayuda/envios' },
     { texto: 'Cambios y devoluciones', href: '/ayuda/cambios' },
