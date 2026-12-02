@@ -54,14 +54,24 @@ export function Header() {
                 <button
                   aria-expanded={tiendaAbierta}
                   aria-haspopup="true"
-                  className={itemMenu}
+                  className={`${itemMenu} inline-flex items-center gap-1.5`}
                   onClick={() => setTiendaAbierta((v) => !v)}
                   type="button"
                 >
-                  Tienda{' '}
-                  <span aria-hidden="true" className="ml-1 text-[9px]">
-                    ▾
-                  </span>
+                  Tienda
+                  {/* Flecha del mismo alto que el texto del menú, girada cuando está abierto. */}
+                  <svg
+                    aria-hidden="true"
+                    className={`size-[11px] transition-transform ${tiendaAbierta ? 'rotate-180' : ''}`}
+                    fill="none"
+                    stroke="currentColor"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2.5}
+                    viewBox="0 0 12 12"
+                  >
+                    <path d="M2.5 4.5 6 8l3.5-3.5" />
+                  </svg>
                 </button>
                 {tiendaAbierta && (
                   <ul className="absolute top-full left-0 mt-4 flex min-w-48 flex-col gap-1 rounded-card bg-superficie p-3 shadow-lg">

@@ -31,7 +31,7 @@ export default async function AccesoriosPage({ searchParams }: { searchParams: P
 
   return (
     <main className="mx-auto flex max-w-[1440px] flex-col px-4 pt-1 sm:px-10 sm:pt-1">
-      <section className="flex flex-col gap-5 rounded-[24px] bg-detalle px-6 py-8 text-texto sm:rounded-[28px] sm:px-12 sm:py-11 lg:flex-row lg:items-end lg:justify-between">
+      <section className="flex flex-col gap-5 rounded-[24px] bg-detalle px-6 py-8 text-sobre-detalle sm:rounded-[28px] sm:px-12 sm:py-11 lg:flex-row lg:items-end lg:justify-between">
         <div className="flex flex-col gap-2.5">
           <p className="text-[11px] font-medium tracking-[0.14em] uppercase sm:text-xs">
             Âustral accesorios

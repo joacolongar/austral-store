@@ -21,6 +21,8 @@
   /* Coral red: badges, ola del logo, puntos de piedra, foco */
   --acento: #e84141;
   --sobre-acento: #ffffff;
+  /* Texto sobre el rosa (detalle): coral, pedido por joaco (2026-12-02). */
+  --sobre-detalle: #e84141;
   /* Color de marca de WhatsApp, solo para el botón flotante. */
   --whatsapp: #25d366;
 }
@@ -44,6 +46,7 @@
   --color-detalle: var(--detalle);
   --color-acento: var(--acento);
   --color-sobre-acento: var(--sobre-acento);
+  --color-sobre-detalle: var(--sobre-detalle);
   --color-whatsapp: var(--whatsapp);
 
   --font-display: var(--font-archivo-black), 'Archivo Black', system-ui, sans-serif;

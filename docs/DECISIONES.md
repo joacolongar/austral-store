@@ -2,8 +2,14 @@
 
 > Una entrada por decisión, la más nueva arriba. Formato: contexto, decisión, alternativas descartadas, consecuencias. Si una decisión se reemplaza, marcala como "Reemplazada por DEC-n" en vez de borrarla.
 
+## DEC-016 · Panel con menú propio y estética de la tienda (2026-12-02)
+- **Decisión:** el menú lateral de `/admin` es propio (`NavAustral`), ordenado por sección de la web: Accesorios (Piezas, Piedras), Deportes (Productos), Inicio de la web, Ajustes. Los productos de Accesorios y Deportes se listan siempre por separado (pestañas `FiltroSeccion`; la lista sin filtro abre Accesorios). Tema claro fijo con la escala de colores teal en `custom.scss`, tipografías de la tienda (`ProveedorAdmin`), logo y favicon de Austral, botón "← Volver" en el encabezado y tarjetas del selector clickeables.
+- **Por qué:** pedido de joaco: el menú de Payload repetía "Inicio › Inicio" y mezclaba los productos de las dos secciones; el panel tenía que verse como la web.
+- **Consecuencias:** al sumar una colección nueva hay que agregarla a `NavAustral` (no aparece sola en el menú). Sigue siendo una sola colección `productos` con el campo `mundo`, sin migraciones.
+
 ## DEC-015 · Paleta teal + mint con rosas (2026-12-02) — reemplaza a DEC-005
 - **Decisión (joaco):** teal `#018081` (primario: logo, botones, bloque Deportes, cinta) y mint `#E1F9F4` (superficie: header, cards, footer) como principales; blush pink `#F9D2D7` (detalle: bloque Accesorios, filtros activos, chips) y coral red `#E84141` (acento: badges, pico y ola del logo, foco) para detalles. Fondo `#FFFDF6` igual.
+- **Ajuste (2026-12-02, joaco):** sobre el blush pink el texto va en coral `#E84141` (token `sobre-detalle`), no en teal.
 - **Supuesto:** el texto corrido usa un teal un poco más oscuro (`#016B6C`) para leerse bien también sobre el rosa (contraste AA 4.6:1; el teal puro da 3.5:1 sobre rosa).
 - **Consecuencias:** favicon nuevo (`public/favicon.svg`, Â en crema con pico rosa sobre teal) + `apple-touch-icon.png`, también en el panel. El Figma de diseños sigue con la paleta vieja hasta actualizarlo.
 

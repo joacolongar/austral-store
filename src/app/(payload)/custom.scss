@@ -1,0 +1,173 @@
+/*
+ * Panel con la estética de la tienda (DEC-015): fondo crema, mint y teal, rosas para detalles.
+ * El panel está fijo en tema claro (admin.theme = 'light' en payload.config.ts).
+ * Las tipografías las carga ProveedorAdmin (next/font).
+ * Payload arma todos sus grises con --color-base-*: acá los reemplazamos por una escala de teal.
+ */
+:root {
+  --as-fondo: #fffdf6;
+  --as-superficie: #e1f9f4;
+  --as-primario: #018081;
+  --as-texto: #016b6c;
+  --as-sobre-primario: #fffdf6;
+  --as-detalle: #f9d2d7;
+  --as-acento: #e84141;
+
+  --color-base-0: rgb(255 253 246);
+  --color-base-50: rgb(242 251 247);
+  --color-base-100: rgb(225 249 244);
+  --color-base-150: rgb(201 233 226);
+  --color-base-200: rgb(186 222 216);
+  --color-base-250: rgb(171 212 205);
+  --color-base-300: rgb(156 201 195);
+  --color-base-350: rgb(141 190 185);
+  --color-base-400: rgb(126 180 176);
+  --color-base-450: rgb(110 169 166);
+  --color-base-500: rgb(95 158 156);
+  --color-base-550: rgb(78 149 148);
+  --color-base-600: rgb(60 139 139);
+  --color-base-650: rgb(43 130 131);
+  --color-base-700: rgb(29 122 123);
+  --color-base-750: rgb(15 115 116);
+  --color-base-800: rgb(1 107 108);
+  --color-base-850: rgb(1 92 93);
+  --color-base-900: rgb(1 77 78);
+  --color-base-950: rgb(1 62 63);
+  --color-base-1000: rgb(1 47 48);
+
+  --theme-success-500: var(--as-primario);
+  --style-radius-s: 10px;
+  --style-radius-m: 14px;
+  --style-radius-l: 20px;
+}
+
+html[data-theme='light'] {
+  --theme-bg: var(--as-fondo);
+  --theme-text: var(--as-texto);
+  --theme-input-bg: #ffffff;
+  --accessibility-outline: 2px solid var(--as-acento);
+}
+
+/* Botones redondeados como en la web: primario teal, secundario con borde. */
+.btn {
+  border-radius: 999px;
+}
+.btn--style-primary {
+  --bg-color: var(--as-primario);
+  --hover-bg: var(--as-texto);
+  --color: var(--as-sobre-primario);
+  --hover-color: var(--as-sobre-primario);
+}
+.btn--style-pill {
+  --bg-color: var(--as-superficie);
+  --color: var(--as-texto);
+  --hover-bg: var(--as-detalle);
+}
+
+/* Menú lateral en mint, con el link activo marcado en coral. */
+.nav {
+  background: var(--as-superficie);
+}
+.nav__link-indicator {
+  background: var(--as-acento);
+}
+
+/* Títulos con la tipografía de la marca. */
+.doc-header__title,
+.list-header__title,
+.selector-seccion__titulo,
+.selector-seccion__card h2 {
+  font-family: var(--as-font-titulo), system-ui, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+/* Menú propio (NavAustral). */
+.nav-austral {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.nav-austral__grupo {
+  display: flex;
+  flex-direction: column;
+}
+.nav-austral__titulo {
+  margin: 0 0 4px;
+  color: var(--as-texto);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+.nav-austral__link {
+  color: var(--as-texto);
+  font-weight: 500;
+}
+.nav-austral__link[aria-current='page'] {
+  color: var(--as-primario);
+  font-weight: 700;
+}
+.nav-austral__web {
+  color: var(--as-primario);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Botón "← Volver" (en el encabezado de todas las pantallas). */
+.app-header__actions-wrapper {
+  order: -1;
+}
+.boton-volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border: 1.5px solid var(--as-primario);
+  border-radius: 999px;
+  background: var(--as-fondo);
+  color: var(--as-primario);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.boton-volver:hover {
+  background: var(--as-superficie);
+}
+
+/* Pestañas Accesorios / Deportes arriba de la lista de productos. */
+.filtro-seccion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.filtro-seccion__pills {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--as-superficie);
+}
+.filtro-seccion__pill {
+  padding: 8px 18px;
+  border-radius: 999px;
+  color: var(--as-texto);
+  font-weight: 600;
+  text-decoration: none;
+}
+.filtro-seccion__pill[aria-selected='true'] {
+  background: var(--as-primario);
+  color: var(--as-sobre-primario);
+}
+.filtro-seccion__nuevo {
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--as-primario);
+  color: var(--as-sobre-primario);
+  font-weight: 600;
+  text-decoration: none;
+}
