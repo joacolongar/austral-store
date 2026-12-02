@@ -53,11 +53,13 @@ export default async function HomePage() {
   return (
     <main>
       <h1 className="sr-only">Austral Store: accesorios hechos a mano y deportes</h1>
-      <div className="mx-auto grid max-w-[1440px] gap-3 px-4 pt-1 pb-6 sm:px-10 sm:pt-2 lg:grid-cols-2 lg:gap-5">
+      <Novedades productos={productos.docs.map(aNovedad)} soloAccesorios={!secciones.deportes} />
+      {/* Las dos secciones van debajo de Novedades. */}
+      <div className="mx-auto grid max-w-[1440px] gap-3 px-4 pt-4 pb-10 sm:px-10 sm:pt-6 sm:pb-16 lg:grid-cols-2 lg:gap-5">
         <BloqueHero
           boton="Ver accesorios"
           bajada="Collares y pulseras únicos, con piedras naturales e hilo encerado. Cada piedra cuenta algo."
-          etiqueta="01 · Hecho a mano"
+          etiqueta="02 · Hecho a mano"
           fotos={((f) => (f ? [f] : campanaAccesorios))(aFoto(inicio.fotoAccesorios))}
           href="/accesorios"
           titulo={['Accesorios', 'con significado']}
@@ -66,7 +68,7 @@ export default async function HomePage() {
         <BloqueHero
           boton="Ver deportes"
           bajada="Ropa y accesorios para entrenar, correr y moverte al aire libre."
-          etiqueta="02 · Austral Sport"
+          etiqueta="03 · Austral Sport"
           fotos={((f) => (f ? [f] : []))(aFoto(inicio.fotoDeportes))}
           href="/deportes"
           proximamente={!secciones.deportes}
@@ -74,7 +76,6 @@ export default async function HomePage() {
           tono="primario"
         />
       </div>
-      <Novedades productos={productos.docs.map(aNovedad)} soloAccesorios={!secciones.deportes} />
     </main>
   )
 }

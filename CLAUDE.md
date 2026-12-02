@@ -37,7 +37,7 @@ Web de Austral Store. **Austral Store es la marca general**; adentro tiene secci
 ## Diseño
 - Figma de diseños (aprobado para arrancar): https://www.figma.com/design/ZCQFJ02LtKpIJFmmNNre3I — página "Base" (variables, logo, componentes) y "Diseños" (escritorio: Home, Ficha collar, Deportes catálogo y ficha, Accesorios; celular: Home y Ficha collar; panel admin: Login, Elegir sección, Accesorios productos, Nueva pieza, Editar piedra).
 - Figma de exploración de paletas (histórico): https://www.figma.com/design/CphdbbJsOKSldLAUiINffY
-- Paleta aprobada (ver DEC-005): fondo `#FFFDF6`, superficie `#E6EFE9`, texto/logo/botón principal verde `#02462E`, detalle amarillo `#FEC700` (pico y ola del logo), acento sandía `#F25F5C`, texto sobre primario `#FFFDF6`. Fuente de verdad: variables "Austral / Color" en la página "Base" del Figma.
+- Paleta aprobada (ver DEC-015): fondo `#FFFDF6`, superficie mint `#E1F9F4`, primario teal `#018081` (logo, botones), texto teal oscuro `#016B6C`, detalle blush pink `#F9D2D7`, acento coral red `#E84141` (badges, pico y ola del logo), texto sobre primario `#FFFDF6`. Fuente de verdad: tokens en `src/app/(frontend)/styles.css` (el Figma todavía tiene la paleta verde/amarilla anterior).
 - Tipografías: Archivo Black (títulos), DM Sans (texto, menú, botones).
 - Estética minimalista: header flotante redondeado, cinta de anuncios, títulos numerados ("01 / La selección"), filtros pill, botones redondeados, cards limpias con badge, WhatsApp flotante.
 - Los colores van como variables CSS / tokens de Tailwind; nunca hex sueltos en componentes.

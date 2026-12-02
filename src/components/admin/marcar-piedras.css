@@ -1,10 +1,10 @@
 /* Editor de puntos (#11). Colores de la marca, como en selector-seccion.css (DEC-005). */
 .marcar-piedras {
-  --as-primario: #02462e;
+  --as-primario: #018081;
   --as-sobre-primario: #fffdf6;
-  --as-superficie: #e6efe9;
-  --as-detalle: #fec700;
-  --as-acento: #f25f5c;
+  --as-superficie: #e1f9f4;
+  --as-detalle: #f9d2d7;
+  --as-acento: #e84141;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -75,7 +75,7 @@
 
 .marcar-piedras__punto[data-elegido] {
   background: var(--as-acento);
-  outline: 3px solid rgb(242 95 92 / 0.35);
+  outline: 3px solid rgb(232 65 65 / 0.35);
 }
 
 .marcar-piedras__ayuda {
@@ -130,7 +130,7 @@
   width: 18px;
   height: 18px;
   flex-shrink: 0;
-  border: 1px solid rgb(2 70 46 / 0.25);
+  border: 1px solid rgb(1 128 129 / 0.25);
   border-radius: 999px;
 }
 

@@ -2,6 +2,11 @@
 
 > Una entrada por decisión, la más nueva arriba. Formato: contexto, decisión, alternativas descartadas, consecuencias. Si una decisión se reemplaza, marcala como "Reemplazada por DEC-n" en vez de borrarla.
 
+## DEC-015 · Paleta teal + mint con rosas (2026-12-02) — reemplaza a DEC-005
+- **Decisión (joaco):** teal `#018081` (primario: logo, botones, bloque Deportes, cinta) y mint `#E1F9F4` (superficie: header, cards, footer) como principales; blush pink `#F9D2D7` (detalle: bloque Accesorios, filtros activos, chips) y coral red `#E84141` (acento: badges, pico y ola del logo, foco) para detalles. Fondo `#FFFDF6` igual.
+- **Supuesto:** el texto corrido usa un teal un poco más oscuro (`#016B6C`) para leerse bien también sobre el rosa (contraste AA 4.6:1; el teal puro da 3.5:1 sobre rosa).
+- **Consecuencias:** favicon nuevo (`public/favicon.svg`, Â en crema con pico rosa sobre teal) + `apple-touch-icon.png`, también en el panel. El Figma de diseños sigue con la paleta vieja hasta actualizarlo.
+
 ## DEC-014 · Botón de arrepentimiento por WhatsApp y dominio propio (2026-11-30)
 - **Contexto:** el lanzamiento (#12) pide botón de arrepentimiento (Res. 424/2020) y dominio propio, pero todavía no hay envío de mails (Resend llega en fase 2).
 - **Decisión:** `/arrepentimiento` es un formulario que arma el pedido y lo abre en WhatsApp; la web no guarda datos. La marca responde con el código de identificación dentro de las 24 h. Dominio: australstr.com.ar (comprado en NIC Argentina). La URL pública vive en `urlSitio` (`src/config/marca.ts`) y se cambia recién cuando el dominio esté activo en Cloudflare, para que sitemap y Open Graph no apunten a un dominio que todavía no responde.
@@ -49,7 +54,7 @@
 - **Limitación conocida:** sin `sharp` en Workers, Payload no redimensiona imágenes. Se resuelve en otro issue (Cloudflare Images o redimensionado al subir).
 - **Consecuencias:** seguimos con Cloudflare; el plan B (Vercel + Neon) queda descartado salvo que el deploy real falle.
 
-## DEC-005 · Paleta final del Figma (2026-11-26) — reemplaza a DEC-003
+## DEC-005 · Paleta final del Figma (2026-11-26) — reemplaza a DEC-003, reemplazada por DEC-015
 - **Decisión:** verde `#02462E` (texto, logo, botón principal), amarillo `#FEC700` (pico y ola, detalles), fondo `#FFFDF6`, superficie `#E6EFE9`, acento sandía `#F25F5C`. Tipografías Archivo Black + DM Sans.
 - **Por qué:** es la versión aprobada por joaco en el Figma de diseños (ZCQFJ02LtKpIJFmmNNre3I).
 

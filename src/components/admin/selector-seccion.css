@@ -1,9 +1,9 @@
 /* Colores de la marca para el panel (mismos valores que los tokens de la web, DEC-005). */
 .selector-seccion {
-  --as-primario: #02462e;
+  --as-primario: #018081;
   --as-sobre-primario: #fffdf6;
-  --as-superficie: #e6efe9;
-  --as-detalle: #fec700;
+  --as-superficie: #e1f9f4;
+  --as-detalle: #f9d2d7;
   padding-block: 32px 64px;
 }
 

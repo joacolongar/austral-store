@@ -68,7 +68,10 @@ export default buildConfig({
     importMap: {
       baseDir: path.resolve(dirname),
     },
-    meta: { titleSuffix: ' · Austral Store' },
+    meta: {
+      titleSuffix: ' · Austral Store',
+      icons: [{ rel: 'icon', type: 'image/svg+xml', url: '/favicon.svg' }],
+    },
     components: {
       // Al entrar al panel se elige la sección a editar (Accesorios, Deportes, Inicio, Pedidos).
       views: {
