@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { Archivo_Black, DM_Sans } from 'next/font/google'
 import React from 'react'
 
@@ -35,8 +35,11 @@ export const metadata: Metadata = {
     images: [{ url: campanaAccesorios[0].url, alt: campanaAccesorios[0].alt }],
   },
   twitter: { card: 'summary_large_image' },
-  icons: { icon: '/logo.svg' },
+  icons: { icon: '/favicon.svg', apple: '/apple-touch-icon.png' },
 }
+
+// Color de la barra del navegador en celular (teal de la marca).
+export const viewport: Viewport = { themeColor: '#018081' }
 
 export default async function RootLayout(props: { children: React.ReactNode }) {
   const { children } = props

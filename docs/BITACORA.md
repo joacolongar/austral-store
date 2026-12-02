@@ -3,23 +3,24 @@
 > Claude: leé siempre "Estado actual" y "Próximos pasos". Al cerrar sesión, reescribilos y agregá una entrada nueva arriba de "Sesiones" (la más nueva primero).
 
 ## Estado actual
-- **Fase:** 1 · Catálogo
-- **Trabajando en:** #12 Lanzamiento (rama `feat/12-lanzamiento`, PR abierto). Falta conectar el dominio australstr.com.ar.
+- **Fase:** 1 · Catálogo (lanzada en https://australstr.com.ar desde 2026-12-01).
+- **Trabajando en:** cambios estéticos pedidos por joaco: paleta teal/mint + rosas (DEC-015), favicon nuevo y Novedades arriba de los bloques en la home.
 - **Bloqueos:** ninguno.
 - **Supuestos vigentes:** venta en Argentina (Mercado Pago, envíos locales). Lanzamiento con compra por WhatsApp (5492665011054).
 
 ## Próximos pasos
-1. joaco: revisar textos de Nosotros y Cambios, y mergear el PR del #12.
-2. Dominio: joaco ya agregó australstr.com.ar en Cloudflare y delegó en NIC a melinda/reese.ns.cloudflare.com (2026-11-30). Rama `feat/12-dominio` (PR en borrador) suma las rutas `custom_domain` y cambia `urlSitio`: mergear recién cuando Cloudflare marque el dominio Active, si no el deploy falla. Con eso se cierra #12. Email de contacto: pendiente.
-3. Crear el usuario de la editora (un admin, desde Usuarios → Crear) y que cargue piezas y piedras.
-4. Preview por PR, pendiente dentro de #3. #8 (Deportes) en Fase 3 (DEC-012).
-
-## Pendientes de joaco
-- Dominio elegido (australstore.com.ar / austral.store / otro). Con el dominio se suma el email de contacto al footer.
-- Ciudad desde donde envían.
-- Lista inicial de piedras con su significado (la arma la editora).
+1. joaco: revisar y mergear el PR de la paleta nueva.
+2. Email de contacto (Cloudflare Email Routing, p. ej. hola@australstr.com.ar) y sumarlo al footer.
+3. joaco: revisar textos de Nosotros y Cambios. La editora crea su cuenta y carga piedras y piezas.
+4. Actualizar el Figma con la paleta nueva (opcional). Preview por PR, pendiente dentro de #3. #8 (Deportes) en Fase 3 (DEC-012).
 
 ## Sesiones
+
+### 2026-12-02 · Paleta teal y orden de la home
+- Dominio: Cloudflare marcó australstr.com.ar Active, se mergeó #29 y el deploy salió bien (#12 cerrado). joaco confirmó que la web carga.
+- Paleta nueva (DEC-015): tokens en `styles.css`, CSS del panel, `logo.svg` y `Logo` (letras en primario, pico y ola en acento). Foco en coral.
+- Favicon: `public/favicon.svg` + `apple-touch-icon.png`, en la web y en el panel (`admin.meta.icons`); `themeColor` teal para la barra del navegador en celular.
+- Home: "01 / Novedades" arriba; los bloques Accesorios (02) y Deportes (03) debajo.
 
 ### 2026-11-30 · #12 Lanzamiento (parte 1)
 - Datos de joaco: dominio australstr.com.ar (comprado en NIC), envíos desde San Luis o Buenos Aires, la cuenta de la editora puede esperar.

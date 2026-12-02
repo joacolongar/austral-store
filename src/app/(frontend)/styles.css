@@ -9,12 +9,17 @@
 
 :root {
   --fondo: #fffdf6;
-  --superficie: #e6efe9;
-  --texto: #02462e;
-  --primario: #02462e;
+  /* Mint */
+  --superficie: #e1f9f4;
+  /* Teal un poco más oscuro para texto corrido: así se lee bien también sobre el rosa (AA). */
+  --texto: #016b6c;
+  /* Teal */
+  --primario: #018081;
   --sobre-primario: #fffdf6;
-  --detalle: #fec700;
-  --acento: #f25f5c;
+  /* Blush pink: fondos de detalle (bloque de accesorios, filtros activos, chips) */
+  --detalle: #f9d2d7;
+  /* Coral red: badges, ola del logo, puntos de piedra, foco */
+  --acento: #e84141;
   --sobre-acento: #ffffff;
   /* Color de marca de WhatsApp, solo para el botón flotante. */
   --whatsapp: #25d366;
@@ -26,8 +31,8 @@
  */
 [data-seccion='deportes'],
 [data-seccion='accesorios'] {
-  --primario: #02462e;
-  --acento: #f25f5c;
+  --primario: #018081;
+  --acento: #e84141;
 }
 
 @theme inline {
@@ -68,7 +73,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-detalle);
+    outline: 2px solid var(--color-acento);
     outline-offset: 2px;
   }
 }

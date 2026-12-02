@@ -36,7 +36,7 @@ const porTipo: Filtro[] = [
 
 const MAXIMO = 8
 
-/** "03 / Novedades": últimas piezas cargadas (las destacadas primero), con filtro por sección. */
+/** "01 / Novedades": últimas piezas cargadas (las destacadas primero), con filtro por sección. */
 export function Novedades({
   productos,
   soloAccesorios = false,
@@ -55,7 +55,7 @@ export function Novedades({
   const verTodo = filtro.valor === 'deportes' ? '/deportes' : '/accesorios'
 
   return (
-    <section className="mx-auto flex max-w-[1440px] flex-col gap-4 px-4 pt-10 pb-6 sm:gap-6 sm:px-10 sm:pt-16">
+    <section className="mx-auto flex max-w-[1440px] flex-col gap-4 px-4 pt-4 pb-6 sm:gap-6 sm:px-10 sm:pt-8">
       <TituloSeccion
         accion={
           <Link
@@ -66,7 +66,7 @@ export function Novedades({
           </Link>
         }
         etiqueta="Novedades"
-        numero="03"
+        numero="01"
         titulo="Novedades"
       />
       <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:gap-2.5 sm:px-0">
