@@ -4,17 +4,23 @@
 
 ## Estado actual
 - **Fase:** 1 · Catálogo (lanzada en https://australstr.com.ar desde 2026-12-01).
-- **Trabajando en:** cambios estéticos pedidos por joaco: paleta teal/mint + rosas (DEC-015), favicon nuevo y Novedades arriba de los bloques en la home.
+- **Trabajando en:** mejoras del panel `/admin` (DEC-016) + retoques de la web (texto coral sobre rosa, flecha de Tienda, WhatsApp nuevo). PR abierto.
 - **Bloqueos:** ninguno.
-- **Supuestos vigentes:** venta en Argentina (Mercado Pago, envíos locales). Lanzamiento con compra por WhatsApp (5492665011054).
+- **Supuestos vigentes:** venta en Argentina (Mercado Pago, envíos locales). Lanzamiento con compra por WhatsApp (+54 9 11 3401-4063 desde 2026-12-02).
 
 ## Próximos pasos
-1. joaco: revisar y mergear el PR de la paleta nueva.
+1. joaco: revisar y mergear el PR del panel (y probarlo desde el celu).
 2. Email de contacto (Cloudflare Email Routing, p. ej. hola@australstr.com.ar) y sumarlo al footer.
 3. joaco: revisar textos de Nosotros y Cambios. La editora crea su cuenta y carga piedras y piezas.
 4. Actualizar el Figma con la paleta nueva (opcional). Preview por PR, pendiente dentro de #3. #8 (Deportes) en Fase 3 (DEC-012).
 
 ## Sesiones
+
+### 2026-12-02 · Panel /admin con la estética de la tienda
+- Menú propio por sección (sin "Inicio › Inicio"), piezas de Accesorios y productos de Deportes separados con pestañas, "+ Nueva pieza / Nuevo producto" que arranca con la sección elegida (`CampoMundo`, espera a que el formulario termine de cargar).
+- Tema claro fijo con escala teal, DM Sans y Archivo Black, logo en el login, favicon como ícono, sin Gravatar.
+- Botón "← Volver" en todas las pantallas (menos el selector). Tarjetas del selector clickeables, saludo "¡Hola de vuelta! ¿En qué trabajamos hoy?". "Inicio" pasa a llamarse "Inicio de la web".
+- Web: texto coral sobre el rosa (bloque Accesorios, encabezado del catálogo, filtros y chips activos, botón detalle). Flecha de "Tienda" como ícono del alto del texto. WhatsApp ahora al +54 9 11 3401-4063.
 
 ### 2026-12-02 · Paleta teal y orden de la home
 - Dominio: Cloudflare marcó australstr.com.ar Active, se mergeó #29 y el deploy salió bien (#12 cerrado). joaco confirmó que la web carga.

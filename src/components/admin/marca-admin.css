@@ -1,0 +1,15 @@
+/* En el panel no hay Tailwind: los colores del logo salen de las variables del panel. */
+.logo-admin {
+  width: 220px;
+  height: auto;
+}
+.logo-admin .fill-primario {
+  fill: var(--as-primario);
+}
+.logo-admin .fill-acento {
+  fill: var(--as-acento);
+}
+.icono-admin {
+  display: block;
+  border-radius: 8px;
+}

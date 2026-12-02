@@ -2,7 +2,7 @@
 export const marca = {
   nombre: 'Austral Store',
   /** Número en formato internacional para wa.me (54 + 9 + código de área + número). */
-  whatsapp: '5492665011054',
+  whatsapp: '5491134014063',
   whatsappMensaje: '¡Hola! Vengo de la web de Austral Store.',
   instagram: 'australstore.ar',
   email: null as string | null,

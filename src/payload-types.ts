@@ -174,7 +174,7 @@ export interface Producto {
    */
   medidas?: string | null
   /**
-   * Cada piedra de la pieza y dónde está en la foto principal (en % desde arriba a la izquierda).
+   * Se completa solo al marcar la foto de arriba. Acá podés ajustar la posición fina (en % desde arriba a la izquierda).
    */
   piedras?:
     | {
@@ -478,15 +478,15 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
 export interface Inicio {
   id: number
   /**
-   * Foto del bloque amarillo de la home.
+   * Foto del bloque rosa (Accesorios) de la home.
    */
   fotoAccesorios?: (number | null) | Media
   /**
-   * Foto del bloque verde de la home.
+   * Foto del bloque teal (Deportes) de la home.
    */
   fotoDeportes?: (number | null) | Media
   /**
-   * Frases cortas de la franja verde de arriba de todo. En el celular se ve una a la vez. Si no hay ninguna, la franja no aparece.
+   * Frases cortas de la franja teal de arriba de todo. En el celular se ve una a la vez. Si no hay ninguna, la franja no aparece.
    */
   anuncios?:
     | {

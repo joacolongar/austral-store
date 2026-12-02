@@ -5,8 +5,7 @@ import { logueado } from '../access'
 /** Sección "Inicio" del panel: lo que se ve en todas las páginas y en la home. */
 export const Inicio: GlobalConfig = {
   slug: 'inicio',
-  label: 'Inicio',
-  admin: { group: 'Inicio' },
+  label: 'Inicio de la web',
   access: {
     read: () => true,
     update: logueado,
@@ -20,14 +19,14 @@ export const Inicio: GlobalConfig = {
           label: 'Foto de campaña · Accesorios',
           type: 'upload',
           relationTo: 'media',
-          admin: { description: 'Foto del bloque amarillo de la home.' },
+          admin: { description: 'Foto del bloque rosa (Accesorios) de la home.' },
         },
         {
           name: 'fotoDeportes',
           label: 'Foto de campaña · Deportes',
           type: 'upload',
           relationTo: 'media',
-          admin: { description: 'Foto del bloque verde de la home.' },
+          admin: { description: 'Foto del bloque teal (Deportes) de la home.' },
         },
       ],
     },
@@ -39,7 +38,7 @@ export const Inicio: GlobalConfig = {
       maxRows: 6,
       admin: {
         description:
-          'Frases cortas de la franja verde de arriba de todo. En el celular se ve una a la vez. Si no hay ninguna, la franja no aparece.',
+          'Frases cortas de la franja teal de arriba de todo. En el celular se ve una a la vez. Si no hay ninguna, la franja no aparece.',
       },
       fields: [
         {

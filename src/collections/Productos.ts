@@ -26,7 +26,9 @@ export const Productos: CollectionConfig = {
   admin: {
     useAsTitle: 'nombre',
     group: 'Productos',
-    defaultColumns: ['nombre', 'mundo', 'tipo', 'precio', 'estado', 'destacado'],
+    defaultColumns: ['nombre', 'tipo', 'precio', 'estado', 'destacado'],
+    // Accesorios y Deportes se listan por separado (pestañas arriba de la lista).
+    components: { beforeList: ['@/components/admin/FiltroSeccion#FiltroSeccion'] },
     listSearchableFields: ['nombre'],
   },
   access: {
@@ -56,6 +58,7 @@ export const Productos: CollectionConfig = {
           name: 'mundo',
           label: 'Sección',
           type: 'select',
+          admin: { components: { Field: '@/components/admin/CampoMundo#CampoMundo' } },
           required: true,
           defaultValue: 'bijouterie',
           options: [

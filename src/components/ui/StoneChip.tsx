@@ -33,9 +33,9 @@ export function StoneChip({
     </>
   )
   const clases = cn(
-    'inline-flex items-center gap-2 rounded-full py-2 pr-4 pl-2.5 text-sm leading-none font-medium text-texto',
+    'inline-flex items-center gap-2 rounded-full py-2 pr-4 pl-2.5 text-sm leading-none font-medium',
     resaltada ? 'border-2 border-acento' : 'border border-texto',
-    activa ? 'bg-detalle' : 'bg-superficie',
+    activa ? 'bg-detalle text-sobre-detalle' : 'bg-superficie text-texto',
     onClick && 'transition-colors hover:bg-detalle/40',
     className,
   )

@@ -72,7 +72,20 @@ export default buildConfig({
       titleSuffix: ' · Austral Store',
       icons: [{ rel: 'icon', type: 'image/svg+xml', url: '/favicon.svg' }],
     },
+    // El panel usa la estética clara de la tienda (custom.scss); sin modo oscuro.
+    theme: 'light',
+    // Sin Gravatar: ícono genérico de usuario.
+    avatar: 'default',
     components: {
+      graphics: {
+        Logo: '@/components/admin/MarcaAdmin#LogoAdmin',
+        Icon: '@/components/admin/MarcaAdmin#IconoAdmin',
+      },
+      providers: ['@/components/admin/ProveedorAdmin#ProveedorAdmin'],
+      // Menú lateral por sección de la web (Accesorios, Deportes, Inicio de la web, Ajustes).
+      Nav: '@/components/admin/NavAustral#NavAustral',
+      // "← Volver" en el encabezado de todas las pantallas.
+      actions: ['@/components/admin/BotonVolver#BotonVolver'],
       // Al entrar al panel se elige la sección a editar (Accesorios, Deportes, Inicio, Pedidos).
       views: {
         dashboard: { Component: '@/components/admin/SelectorSeccion#SelectorSeccion' },

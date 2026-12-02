@@ -144,8 +144,10 @@ export function CatalogoAccesorios({
             <button
               aria-pressed={filtros.color === c.id}
               className={cn(
-                'inline-flex items-center gap-2 rounded-full border border-texto py-2 pr-4 pl-2.5 text-sm leading-none font-medium text-texto transition-colors',
-                filtros.color === c.id ? 'bg-detalle' : 'bg-fondo hover:bg-detalle/40',
+                'inline-flex items-center gap-2 rounded-full border py-2 pr-4 pl-2.5 text-sm leading-none font-medium transition-colors',
+                filtros.color === c.id
+                  ? 'border-sobre-detalle bg-detalle text-sobre-detalle'
+                  : 'border-texto bg-fondo text-texto hover:bg-detalle/40',
               )}
               key={c.id}
               onClick={() => cambiar({ color: c.id })}
@@ -219,8 +221,10 @@ function BotonPanel({
     <button
       aria-expanded={abierto}
       className={cn(
-        'inline-flex shrink-0 items-center gap-2 rounded-full border border-texto px-[18px] py-2.5 text-[13px] leading-none font-semibold tracking-pill text-texto uppercase transition-colors',
-        activo ? 'bg-detalle' : 'hover:bg-superficie',
+        'inline-flex shrink-0 items-center gap-2 rounded-full border px-[18px] py-2.5 text-[13px] leading-none font-semibold tracking-pill uppercase transition-colors',
+        activo
+          ? 'border-sobre-detalle bg-detalle text-sobre-detalle'
+          : 'border-texto text-texto hover:bg-superficie',
       )}
       onClick={onClick}
       type="button"
@@ -238,8 +242,10 @@ function StoneChipTodas({ activa, onClick }: { activa: boolean; onClick: () => v
     <button
       aria-pressed={activa}
       className={cn(
-        'inline-flex items-center rounded-full border border-texto px-4 py-2 text-sm leading-none font-medium text-texto transition-colors',
-        activa ? 'bg-detalle' : 'bg-fondo hover:bg-detalle/40',
+        'inline-flex items-center rounded-full border px-4 py-2 text-sm leading-none font-medium transition-colors',
+        activa
+          ? 'border-sobre-detalle bg-detalle text-sobre-detalle'
+          : 'border-texto bg-fondo text-texto hover:bg-detalle/40',
       )}
       onClick={onClick}
       type="button"

@@ -5,7 +5,7 @@ import { Button, cn } from '@/components/ui'
 type Foto = { url: string; alt: string }
 
 /**
- * Bloque grande de la home que lleva a una sección (Accesorios en amarillo, Deportes en verde).
+ * Bloque grande de la home que lleva a una sección (Accesorios en rosa, Deportes en teal).
  * Con `proximamente` no lleva botón: muestra el aviso en lugar de la foto.
  */
 export function BloqueHero({
@@ -32,7 +32,7 @@ export function BloqueHero({
     <section
       className={cn(
         'flex flex-col gap-3.5 overflow-hidden rounded-[24px] px-6 pt-7 pb-6 sm:gap-[18px] sm:rounded-[28px] sm:p-12 lg:h-[600px]',
-        enPrimario ? 'bg-primario text-sobre-primario' : 'bg-detalle text-texto',
+        enPrimario ? 'bg-primario text-sobre-primario' : 'bg-detalle text-sobre-detalle',
       )}
     >
       <p className="text-[11px] font-medium tracking-[0.14em] uppercase sm:text-xs">{etiqueta}</p>
@@ -54,7 +54,7 @@ export function BloqueHero({
         <div
           className={cn(
             'grid h-[120px] w-full place-items-center rounded-[16px] border-[1.5px] border-dashed sm:h-[200px] sm:rounded-card lg:h-auto lg:flex-1',
-            enPrimario ? 'border-sobre-primario/40' : 'border-texto/40',
+            enPrimario ? 'border-sobre-primario/40' : 'border-sobre-detalle/40',
           )}
         >
           <p className="font-display text-2xl uppercase sm:text-4xl">Próximamente</p>

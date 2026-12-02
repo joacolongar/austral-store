@@ -11,9 +11,9 @@ const base =
 const variantes: Record<Variante, string> = {
   primario: 'bg-primario text-sobre-primario hover:bg-primario/90',
   secundario: 'border-[1.5px] border-texto text-texto hover:bg-superficie',
-  /** Amarillo sobre fondo verde (bloque Deportes de la home). */
-  detalle: 'bg-detalle text-texto hover:bg-detalle/90',
-  /** Borde claro, para usar sobre fondo verde. */
+  /** Rosa (detalle) sobre fondo teal (bloque Deportes de la home). */
+  detalle: 'bg-detalle text-sobre-detalle hover:bg-detalle/90',
+  /** Borde claro, para usar sobre fondo teal. */
   secundarioClaro:
     'border-[1.5px] border-sobre-primario text-sobre-primario hover:bg-sobre-primario/10',
 }
@@ -25,7 +25,7 @@ type ComoLink = Comunes & { href: string; target?: string; rel?: string }
 
 const esLink = (props: ComoBoton | ComoLink): props is ComoLink => typeof props.href === 'string'
 
-/** Botón redondeado del Figma ("Botón / Primario", "Secundario" y el amarillo del hero). Con `href` se renderiza como link. */
+/** Botón redondeado del Figma ("Botón / Primario", "Secundario" y el de detalle del hero). Con `href` se renderiza como link. */
 export function Button(props: ComoBoton | ComoLink) {
   const clases = cn(base, variantes[props.variante ?? 'primario'], props.className)
 
