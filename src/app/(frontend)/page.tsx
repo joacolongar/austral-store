@@ -3,7 +3,7 @@ import React from 'react'
 
 import { BloqueHero } from '@/components/home/BloqueHero'
 import { Novedades, type ProductoNovedad } from '@/components/home/Novedades'
-import { campanaAccesorios, secciones } from '@/config/marca'
+import { portadaAccesorios, secciones } from '@/config/marca'
 import config from '@/payload.config'
 import { aFoto } from '@/lib/catalogo'
 import type { Producto } from '@/payload-types'
@@ -60,7 +60,7 @@ export default async function HomePage() {
           boton="Ver accesorios"
           bajada="Collares y pulseras únicos, con piedras naturales e hilo encerado. Cada piedra cuenta algo."
           etiqueta="02 · Hecho a mano"
-          fotos={((f) => (f ? [f] : campanaAccesorios))(aFoto(inicio.fotoAccesorios))}
+          fotos={((f) => (f ? [f] : portadaAccesorios))(aFoto(inicio.fotoAccesorios))}
           href="/accesorios"
           titulo={['Accesorios', 'con significado']}
           tono="detalle"
