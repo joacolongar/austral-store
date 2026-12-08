@@ -4,17 +4,23 @@
 
 ## Estado actual
 - **Fase:** 1 · Catálogo (lanzada en https://australstr.com.ar desde 2026-12-01).
-- **Trabajando en:** mejoras del panel `/admin` (DEC-016) + retoques de la web (texto coral sobre rosa, flecha de Tienda, WhatsApp nuevo). PR abierto.
+- **Trabajando en:** fotos nuevas en la portada de Accesorios de la home (#34). PR abierto.
 - **Bloqueos:** ninguno.
 - **Supuestos vigentes:** venta en Argentina (Mercado Pago, envíos locales). Lanzamiento con compra por WhatsApp (+54 9 11 3401-4063 desde 2026-12-02).
 
 ## Próximos pasos
-1. joaco: revisar y mergear el PR del panel (y probarlo desde el celu).
+1. joaco: revisar y mergear el PR de la portada de Accesorios (#34).
 2. Email de contacto (Cloudflare Email Routing, p. ej. hola@australstr.com.ar) y sumarlo al footer.
 3. joaco: revisar textos de Nosotros y Cambios. La editora crea su cuenta y carga piedras y piezas.
 4. Actualizar el Figma con la paleta nueva (opcional). Preview por PR, pendiente dentro de #3. #8 (Deportes) en Fase 3 (DEC-012).
 
 ## Sesiones
+
+### 2026-12-08 · #34 Fotos de la portada de Accesorios
+- joaco mandó 4 fotos para el bloque de Accesorios de la home: collar de jaspe dálmata, collar de sodalita, pulsera "Luck" con cadena y collar de cuarzo cristal con corazón. En `public/campana/` (WebP, máx. 1200 px, sin EXIF) y en `portadaAccesorios` (`src/config/marca.ts`), con `posicion` para ajustar el recorte.
+- `BloqueHero`: con 4 fotos arma una tira de cuatro columnas (200 px de alto en celular, 300 px en tablet, llena el bloque en compu). Con 1 a 3 fotos queda igual que antes.
+- Las fotos viejas (`campanaAccesorios`) siguen en Nosotros y en la vista previa al compartir el link.
+- Ojo: si en el panel se carga una foto en "Inicio de la web › Foto de Accesorios", esa reemplaza a las 4.
 
 ### 2026-12-02 · Panel /admin con la estética de la tienda
 - Menú propio por sección (sin "Inicio › Inicio"), piezas de Accesorios y productos de Deportes separados con pestañas, "+ Nueva pieza / Nuevo producto" que arranca con la sección elegida (`CampoMundo`, espera a que el formulario termine de cargar).

@@ -2,7 +2,7 @@ import React from 'react'
 
 import { Button, cn } from '@/components/ui'
 
-type Foto = { url: string; alt: string }
+type Foto = { url: string; alt: string; posicion?: string }
 
 /**
  * Bloque grande de la home que lleva a una sección (Accesorios en rosa, Deportes en teal).
@@ -78,27 +78,31 @@ function Fotos({ fotos }: { fotos: Foto[] }) {
       </div>
     )
   }
-  // Una foto ocupa todo; varias se reparten: la primera grande y el resto al costado.
+  // Una foto ocupa todo; 2 o 3 se reparten (la primera grande y el resto al costado);
+  // 4 van en una tira de cuatro columnas.
+  const tira = fotos.length >= 4
   return (
     <div
       className={cn(
         caja,
         'grid gap-2 bg-transparent',
-        fotos.length > 1 && 'grid-cols-[2fr_1fr] grid-rows-2',
+        tira && 'h-[200px] grid-cols-4 gap-1.5 sm:h-[300px] sm:gap-2',
+        !tira && fotos.length > 1 && 'grid-cols-[2fr_1fr] grid-rows-2',
       )}
     >
-      {fotos.slice(0, 3).map((f, i) => (
+      {fotos.slice(0, tira ? 4 : 3).map((f, i) => (
         // eslint-disable-next-line @next/next/no-img-element
         <img
           alt={f.alt}
           className={cn(
             'size-full min-h-0 rounded-[12px] object-cover sm:rounded-foto',
-            fotos.length > 1 && i === 0 && 'row-span-2',
-            fotos.length === 2 && i === 1 && 'row-span-2',
+            !tira && fotos.length > 1 && i === 0 && 'row-span-2',
+            !tira && fotos.length === 2 && i === 1 && 'row-span-2',
           )}
           fetchPriority={i === 0 ? 'high' : undefined}
           key={f.url}
           src={f.url}
+          style={f.posicion ? { objectPosition: f.posicion } : undefined}
         />
       ))}
     </div>

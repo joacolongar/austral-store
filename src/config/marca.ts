@@ -56,5 +56,30 @@ export const campanaAccesorios = [
   { url: '/campana/pulsera-luck.webp', alt: 'Pulsera de ágata negra con dije "Luck"' },
 ]
 
+/**
+ * Fotos de la portada de Accesorios en la home (las eligió joaco el 2026-12-08).
+ * `posicion` es el object-position del recorte, para que se vea la parte importante.
+ */
+export const portadaAccesorios = [
+  {
+    url: '/campana/collar-dalmata.webp',
+    alt: 'Collar de jaspe dálmata con mostacillas verdes y celestes sobre lino',
+    posicion: '80% 50%',
+  },
+  {
+    url: '/campana/collar-sodalita.webp',
+    alt: 'Collar de chips de sodalita y piedras claras sobre tela azul',
+  },
+  {
+    url: '/campana/pulsera-luck-cadena.webp',
+    alt: 'Pulsera de chips de ágata negra con cadena y dije "Luck"',
+    posicion: '58% 50%',
+  },
+  {
+    url: '/campana/collar-cuarzo-cristal.webp',
+    alt: 'Collar de cuarzo cristal con corazón de cuarzo rosa',
+  },
+]
+
 /** Cuidados que se muestran en la ficha de cada accesorio. */
 export const cuidadosAccesorios = 'Evitar agua, perfumes y cremas. Guardar en un lugar seco.'
